@@ -1,0 +1,34 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@font-face {
+  font-family: "Jacquard";
+  src: url(assets/fonts/Jacquard12-Regular.ttf);
+}
+
+@font-face {
+  font-family: "Silkscreen";
+  src: url(assets/fonts/Silkscreen-Regular.ttf);
+}
+
+@theme {
+  --color-dark: #533c39;
+  --color-light: #f5e7d1;
+  --color-accent: #342623;
+  --color-accent-red: #dd5639;
+  --text-title: 2.3rem;
+  --font-title: "Jacquard";
+  --font-heading: "Silkscreen"
+}
+
+@layer base {
+  body {
+      background-color: var(--color-accent);
+      color: var(--color-light);
+      font-size: var(--text-title);
+      font-family: var(--font-title);
+  }
+  header {
+    font-family: var(--font-heading);
+  }
+}
