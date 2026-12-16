@@ -1,12 +1,16 @@
 import ReactMarkdown from "react-markdown"
 
 type BookProps = {
-    text: string
+    text: string,
+    onClose: () => void;
 }
 
-const Book = ({text}: BookProps) => {
+const Book = ({text, onClose}: BookProps) => {
   return (
-      <div className="prose"><ReactMarkdown>{text}</ReactMarkdown></div>
+    <div>
+        <button type="button" aria-label="Close" onClick={onClose}>X</button>
+        <div className="prose"><ReactMarkdown>{text}</ReactMarkdown></div>
+    </div>
   )
 }
 

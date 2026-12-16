@@ -6,4 +6,5 @@ export type Item = {
     alt ?: string;
     padding ?: string;
     aspect ?: string;
+    onClick?: () => void;
 }

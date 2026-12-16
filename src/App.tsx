@@ -1,8 +1,10 @@
 import Card from "./components/Card";
 import type { Item } from "./types";
-import byron from "./assets/text/byron.md?raw";
 import Book from "./components/Book";
+import { useState } from "react";
 
+const texts = import.meta.glob<string>("./assets/text/*.md", {eager: true, query: "?raw", import: "default"});
+console.log(texts)
 const items: Item[] = [
   {
     id: "chewed-up",
@@ -50,6 +52,11 @@ const items: Item[] = [
 ]
 
 const App = () => {
+
+  const [activeId, setActiveId] = useState<string | null>(null);
+  const key = activeId ? `./assets/text/${activeId}.md` : undefined;
+  const openText = key ? texts[key] : undefined;
+
   return (
     <div>
       <header className="border-b-4 border-dotted bg-accent shadow-[inset_30px_-30px_20px_rgba(0,0,0,0.4),inset_-15px_15px_20px_rgba(140,98,96,0.5)]">
@@ -60,10 +67,11 @@ const App = () => {
       </header>
 
       <div className="grid grid-cols-6 gap-7 p-20 text-center">
-        { items.map(item => <Card key={item.id} id={item.id} title={item.title} imageSrc={item.imageSrc} colSpan={item.colSpan} alt={item.alt} padding={item.padding} aspect={item.aspect} />) }
+        { items.map(item => <Card key={item.id} id={item.id} title={item.title} imageSrc={item.imageSrc} colSpan={item.colSpan} alt={item.alt} padding={item.padding} aspect={item.aspect} onClick={() => setActiveId(item.id)} />) }
       </div>
+      
+      {openText && <Book text={openText} onClose={() => setActiveId(null)} />}
 
-      <Book text={byron} />
     </div>
   )
 }
