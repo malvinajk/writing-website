@@ -11,16 +11,10 @@
   src: url(assets/fonts/Silkscreen-Regular.ttf);
 }
 
-@font-face {
-  font-family: "Maghfirea";
-  src: url(assets/fonts/Maghfirea.otf);
-}
-
 @theme {
   --color-dark: #1e1614;
   --color-light: #f5e7d1;
   --color-accent: #342623;
-  --color-accent-red: #dd5639;
   --text-title: 2.3rem;
   --font-title: "Jacquard";
   --font-heading: "Silkscreen";
