@@ -1,3 +1,5 @@
+## Mirrorshades
+
 I awaken on a chrome coated operating table, with a globular, overhead surgical light, thrusting itself into my sore eyes. There’s something within me, something implanted with a scalpel precision into my mind, and I gag for air. He is gone, and everyone else is gone too. It’s just me and the cold metal, licking my skin. 
 What is it like to be human? Does your skin crawl when you hear the sound of a fingernail scratching against the blackboard? Or does it crawl just at the very thought of that sound? Can you feel your hair growing out of your scalp? When your nervous system sends an impulse straight into your heart, to accelerate your heartbeat or to slow it down, do you feel the tingle of your synapses, or does it frazzle like a bullet shooting right through your muscle? Does your axon groan in pleasure or in agony when it carries the impulse down its back? 
 Do you move a knife, balancing precariously on the edge of a table, or do you just watch it intently? 

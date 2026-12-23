@@ -32,7 +32,7 @@ const items: Item[] = [
     id: "byron",
     title: "I Awaken Hungover in Lord Byron's Bed",
     imageSrc: "/images/arm2.png",
-    colSpan: "col-span-6",
+    colSpan: "md:col-span-6",
     alt: "",
     aspect: "aspect-3/1"
   },
@@ -66,7 +66,7 @@ const App = () => {
         </div>
       </header>
 
-      <div className="grid grid-cols-6 gap-7 p-20 text-center">
+      <div className="grid grid-cols-1 md:grid-cols-6 gap-7 p-6 md:p-20 text-center">
         { items.map(item => <Card key={item.id} id={item.id} title={item.title} imageSrc={item.imageSrc} colSpan={item.colSpan} alt={item.alt} padding={item.padding} aspect={item.aspect} onClick={() => setActiveId(item.id)} />) }
       </div>
       

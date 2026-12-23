@@ -1,3 +1,5 @@
+## Fatigued
+
 “An uncomfortable sentence was writhing at the back of my throat” 
 
 I woke up at 1pm to the loud sound of a loose brick smashing near my bedroom window and looked out, disinterested. The storm was ripping trees out of the ground and lifting roofs, desperately clutched onto buildings. The attic I occupied was trembling and emitting odd, crunching sounds in its joints. I yawned. Scratching my butt cheek, I looked into a kitchen cupboard. There was no coffee in the house. 
