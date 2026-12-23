@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: "/writing-website",
+  base: "/writing-website/",
   plugins: [
     react(),
     tailwindcss(),
