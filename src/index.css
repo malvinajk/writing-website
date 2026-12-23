@@ -11,6 +11,15 @@
   src: url(assets/fonts/Silkscreen-Regular.ttf);
 }
 
+a,
+button,
+[role="button"],
+[type="button"],
+[type="submit"],
+.cursor-pointer {
+  cursor: url("/images/cursor_lighter.png") 4 0, pointer;
+}
+
 @theme {
   --color-dark: #1e1614;
   --color-light: #f5e7d1;
